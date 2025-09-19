@@ -6,6 +6,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/eigerco/beetswap/compare/v0.4.1...v0.5.0) - 2025-09-19
+
+### Added
+
+- [**breaking**] increase msrv to 1.85, add verification on CI ([#72](https://github.com/eigerco/beetswap/pull/72))
+- [**breaking**] upgrade deps and bump rust version to 1.83, add cargo-minimal-versions ([#70](https://github.com/eigerco/beetswap/pull/70))
+
+### Other
+
+- upgrade blockstore to 0.8 ([#73](https://github.com/eigerco/beetswap/pull/73))
+
 ## [0.4.1](https://github.com/eigerco/beetswap/compare/v0.4.0...v0.4.1) - 2025-03-17
 
 ### Fixed
